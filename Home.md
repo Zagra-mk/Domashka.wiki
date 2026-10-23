@@ -130,9 +130,9 @@ $$
 
 <table>
   <tr>
-    <td align="center"><b>Тимлид</b><br/>GitHub, Wiki, CI<br/><code>@твой_ник</code></td>
-    <td align="center"><b>Разработчик</b><br/>Python, тесты<br/><code>@ник2</code></td>
-    <td align="center"><b>Тестировщик</b><br/>QA, документация<br/><code>@ник3</code></td>
+    <td align="center"><b>Тимлид</b><br/>GitHub, Wiki, CI<br/><code>Ангелина</code></td>
+    <td align="center"><b>Разработчик</b><br/>Python, тесты<br/><code>Никита</code></td>
+    <td align="center"><b>Тестировщик</b><br/>QA, документация<br/><code>Зара</code></td>
   </tr>
 </table>
 
