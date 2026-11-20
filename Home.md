@@ -173,6 +173,3 @@ timeline
 - [🏗️ Архитектура](Architecture)
 - [🗺️ План разработки](Roadmap)
 
----
-
-<sub>© 2024 Meme Gallery Team · Made with ❤️ and Python</sub>
